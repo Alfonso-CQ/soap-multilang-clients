@@ -1,3 +1,4 @@
+php
 <?php
 // v2_traduccion.php
 // Uso: php -S localhost:8000
