@@ -1,3 +1,4 @@
+php
 <?php
 // v3_nativo.php
 // Uso: php -S localhost:8000
